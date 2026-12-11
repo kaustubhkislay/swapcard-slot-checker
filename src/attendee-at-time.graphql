@@ -1,0 +1,9 @@
+query SlotCheckerAttendeeAtTime($viewId: ID!, $search: String!, $filters: [Core_EventPeopleListViewFilterInput!], $after: String) {
+  view: Core_eventPeopleListView(viewId: $viewId, search: $search, filters: $filters) {
+    id
+    people: peopleViewFeaturedCards(cursor: { first: 30, after: $after }, includeSelf: true) {
+      nodes { id }
+      pageInfo { hasNextPage endCursor }
+    }
+  }
+}

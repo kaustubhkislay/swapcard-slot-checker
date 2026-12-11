@@ -1,0 +1,13 @@
+[data-swapcard-slot-status]::after {
+  display: block;
+  margin: 3px;
+  padding: 2px 4px;
+  border-radius: 4px;
+  font: 600 11px/1.3 system-ui, sans-serif;
+  text-align: center;
+}
+[data-swapcard-slot-status="clear"]::after { content: "No conflict"; background: #d5efdf; color: #124c34; }
+[data-swapcard-slot-status="conflict"]::after { content: "Conflict"; background: #ffead9; color: #773400; }
+[data-swapcard-slot-status="unknown"]::after { content: "Unverified"; background: #edf0f2; color: #35414a; }
+[data-swapcard-conflict-kind="session"]::after { content: attr(data-swapcard-conflict-names); background: #fff1ab; color: #533c00; }
+[data-swapcard-conflict-kind="meeting"]::after { content: attr(data-swapcard-conflict-names); background: #ffe2df; color: #752720; }

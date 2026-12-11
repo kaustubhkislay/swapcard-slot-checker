@@ -1,0 +1,9 @@
+query SlotCheckerFilterTimes($viewId: ID!, $after: String) {
+  view: Core_eventPeopleListView(viewId: $viewId) {
+    id
+    availabilityFilter(cursor: { first: 100, after: $after }) {
+      nodes { id starts ends }
+      pageInfo { hasNextPage endCursor }
+    }
+  }
+}

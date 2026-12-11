@@ -1,0 +1,12 @@
+query SlotCheckerCardPerson($eventId: ID!, $personId: ID!) {
+  person: Core_eventPersonDetails(id: $personId) {
+    __typename
+    id
+    firstName
+    lastName
+    photoUrl
+    userId
+    userInfo { isUser isSelf hasReceivedRequest }
+    withEvent(eventId: $eventId) { canMeet meetingInvitationsCount(isIndividualMeeting: true) }
+  }
+}

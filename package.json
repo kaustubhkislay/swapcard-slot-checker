@@ -1,0 +1,18 @@
+{
+  "name": "swapcard-slot-checker",
+  "version": "1.4.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "npm run build && node --test test/extension.test.mjs"
+  },
+  "devDependencies": {
+    "@apollo/client": "3.14.0",
+    "esbuild": "0.25.12",
+    "graphql": "16.11.0",
+    "playwright-core": "1.55.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}

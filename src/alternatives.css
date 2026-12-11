@@ -1,0 +1,9 @@
+.alternatives { color:#26312c; font:13px/1.4 system-ui,sans-serif; max-width:100%; pointer-events:auto; }
+.alternatives summary, .alternatives li { box-sizing:border-box; padding:4px 8px; border:1px solid; border-radius:5px; }
+.alternatives summary { width:fit-content; max-width:100%; cursor:pointer; font-weight:600; overflow-wrap:anywhere; }
+.alternatives summary:focus-visible { outline:2px solid #145b9d; outline-offset:1px; }
+.alternatives ul { display:grid; gap:4px; list-style:none; padding:0; margin:5px 0; max-height:220px; overflow:auto; }
+.alternatives [data-kind="session"] { background:#fff1ab; border-color:#bc951d; color:#533c00; }
+.alternatives [data-kind="meeting"] { background:#ffe2df; border-color:#c87570; color:#752720; }
+.alternatives [data-kind="unverified"] { background:#f0f1f2; border-color:#9ca5a9; color:#35414a; }
+.alternatives li { display:grid; gap:2px; }

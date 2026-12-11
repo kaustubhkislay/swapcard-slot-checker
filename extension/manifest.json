@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Swapcard Slot Checker",
+  "version": "1.4.0",
+  "description": "Select a conflict-free meeting time from a Swapcard attendee card, profile, or meeting draft.",
+  "minimum_chrome_version": "120",
+  "content_scripts": [
+    {
+      "matches": ["https://app.swapcard.com/*"],
+      "js": ["checker.js"],
+      "css": ["slots.css"],
+      "world": "MAIN",
+      "run_at": "document_idle"
+    }
+  ]
+}

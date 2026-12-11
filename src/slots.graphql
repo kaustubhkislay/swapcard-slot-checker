@@ -1,0 +1,8 @@
+query SlotCheckerAvailableTimes($eventId: ID!, $peopleIds: [ID!], $exhibitorIds: [ID!], $after: String) {
+  event: Core_event(_id: $eventId) {
+    availableMeetingSlots(peopleIds: $peopleIds, exhibitorIds: $exhibitorIds, cursor: { first: 40, after: $after }) {
+      nodes { id starts ends }
+      pageInfo { hasNextPage endCursor }
+    }
+  }
+}

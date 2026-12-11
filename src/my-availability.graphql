@@ -1,0 +1,22 @@
+query SlotCheckerMyAvailability($eventId: ID!, $dateRange: Core_DateRangeInput!, $timezone: String) {
+  event: Core_event(_id: $eventId) {
+    eventPerson {
+      id
+      withEvent(eventId: $eventId) {
+        meetingSlotsByDayWithState(dateRange: $dateRange, timezone: $timezone) {
+          nextDay
+          slotsByDay {
+            slots {
+              id starts ends state
+              blockingMeeting {
+                id
+                roundtable { id }
+                participants { id person { id firstName lastName } }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

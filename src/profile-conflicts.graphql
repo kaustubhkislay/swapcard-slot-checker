@@ -1,0 +1,6 @@
+query SlotCheckerProfileConflicts($input: Core_ParticipantAgendaConflictsInput!) {
+  conflictParticipants: Core_participantAgendaConflicts(input: $input) {
+    participantId
+    conflicts { __typename }
+  }
+}
